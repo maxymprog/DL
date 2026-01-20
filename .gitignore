@@ -1,0 +1,16 @@
+venv/
+.env
+.ipynb_checkpoints/
+__pycache__/
+
+
+*.zip
+*.rar
+*.7z
+*.keras
+*.h5
+*.dat
+PetImages/
+training/
+validation/
+tmp/
